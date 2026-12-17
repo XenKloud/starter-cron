@@ -1,0 +1,1 @@
+{ "schedules": { "daily": { "cron": "0 8 * * MON-FRI", "run": "jobs/daily.js", "timezone": "America/Toronto" } } }
